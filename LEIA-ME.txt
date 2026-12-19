@@ -1,0 +1,18 @@
+SOBREVOO J1407b — PROJETO ANDROID
+
+Este projeto empacota o jogo HTML original em um app Android de tela cheia e orientação horizontal.
+
+COMO GERAR O APK PELO GITHUB (sem instalar Android Studio):
+1. Entre em https://github.com e crie uma conta, se ainda não tiver.
+2. Crie um repositório novo (New repository), por exemplo: sobrevoo-j1407b.
+3. Envie TODO o conteúdo desta pasta para o repositório (incluindo a pasta .github).
+4. Abra a aba Actions do repositório.
+5. Se aparecer, confirme que deseja habilitar workflows.
+6. Selecione “Gerar APK Android” e toque em “Run workflow”.
+7. Quando terminar com sucesso, abra a execução e baixe o arquivo em Artifacts: “Sobrevoo-J1407b-APK”.
+8. Extraia o ZIP baixado. Dentro estará app-debug.apk. Abra-o no Android e permita instalar apps desta fonte, se o aparelho pedir.
+
+OBSERVAÇÕES:
+- O APK é de teste (debug), não é assinado para publicação na Play Store.
+- O jogo carrega Three.js pelo CDN da Cloudflare, então precisa de internet para carregar a biblioteca 3D.
+- Para distribuir publicamente, use uma versão assinada/release e revise os requisitos de publicação.
